@@ -61,6 +61,8 @@ I’m a junior Flutter developer focused on building responsive, optimized, and 
 
 ## GitHub Stats
 
+<div align="center">
+
 <table>
   <tr>
     <td>
@@ -76,6 +78,9 @@ I’m a junior Flutter developer focused on building responsive, optimized, and 
     </td>
   </tr>
 </table>
+
+</div>
+
 
 ---
 
