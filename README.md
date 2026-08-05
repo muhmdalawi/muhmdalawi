@@ -64,15 +64,15 @@ I’m a junior Flutter developer focused on building responsive, optimized, and 
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.shion.dev/api?username=muhmdalawi&theme=dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.shion.dev/api?username=muhmdalawi&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
     </td>
     <td>
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=muhmdalawi&theme=dark&hide_border=true&layout=compact" alt="Top Languages" />
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=muhmdalawi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com?user=muhmdalawi&theme=dark&hide_border=true" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com/?user=muhmdalawi&theme=dark&hide_border=false" alt="GitHub Streak"/>
     </td>
   </tr>
 </table>
